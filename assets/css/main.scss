@@ -293,6 +293,14 @@ strong {
   background: var(--highlight);
 }
 
+.publication + .publication {
+  margin-top: 0.85rem;
+}
+
+.publication-details:only-child {
+  grid-column: 1 / -1;
+}
+
 .publication-image {
   display: flex;
   align-items: center;
@@ -637,7 +645,8 @@ strong {
 
   .site-nav {
     justify-content: flex-start;
-    overflow-x: auto;
+    flex-wrap: wrap;
+    row-gap: 0.35rem;
     padding-bottom: 0.15rem;
   }
 

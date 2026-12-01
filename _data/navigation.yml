@@ -1,7 +1,11 @@
 main:
-  - title: "Publications"
-    url: /#publications
   - title: "Experience"
     url: /#experience
+  - title: "Publications"
+    url: /#publications
+  - title: "Writing"
+    url: /#writing
+  - title: "Education"
+    url: /#education
   - title: "Blog"
     url: /Blog/

@@ -1,9 +1,9 @@
 <article class="publication">
-  <div class="publication-image">
-    {% if include.image_path %}
+  {% if include.image_path %}
+    <div class="publication-image">
       <img src="{{ include.image_path | relative_url }}" alt="Overview figure for {{ include.title }}" width="1216" height="940" loading="lazy">
-    {% endif %}
-  </div>
+    </div>
+  {% endif %}
   <div class="publication-details">
     <h3 class="publication-title">{% if include.paper_url %}<a href="{{ include.paper_url }}">{{ include.title }}</a>{% else %}{{ include.title }}{% endif %}</h3>
     <p class="publication-authors">{{ include.authors }}</p>

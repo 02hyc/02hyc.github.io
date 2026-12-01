@@ -1,17 +1,28 @@
 ---
 permalink: /
 layout: home
-hide_site_header: true
 author_profile: false
-excerpt: "Yanchen Huang is a Ph.D. student in Computer Science."
-intro: "Hi there! I'm Huang Yanchen. I obtained my Bachelor of Engineering degree in Software Engineering from Nanjing University. I am pursuing a Ph.D. in Computer Science at Westlake University & Zhejiang University. Feel free to contact me!"
+excerpt: "Yanchen Huang is a computer science Ph.D. student at Westlake University and Zhejiang University, currently interning at Baidu."
+intro: "I’m pursuing a Ph.D. in computer science at Westlake University and Zhejiang University and currently interning at Baidu. I study spiking transformers and write about how to evaluate research ideas proposed by language models."
 redirect_from:
   - /about/
   - /about.html
 ---
 
+<section id="experience" class="home-section">
+  <h2>Experience</h2>
+  {% include academic.html %}
+</section>
+
 <section id="publications" class="home-section">
   <h2>Publications</h2>
+
+{% include publications.html
+  title="Enhancing spiking transformers with temporal feedback coding and global-local dynamic neurons"
+  authors="Zeqi Zheng, Zizheng Zhu, Yingchao Yu, Changze Lv, <strong>Yanchen Huang</strong>, Junfeng Tang, Zhaofei Yu, Luziwei Leng, Yaochu Jin"
+  paper_url="https://doi.org/10.1016/j.neunet.2026.109338"
+  conference="Neural Networks, 2026"
+%}
 
 {% include publications.html
   image_path="/images/SpiLiFormer.png"
@@ -21,6 +32,7 @@ redirect_from:
   code_url="https://github.com/KirinZheng/SpiLiFormer"
   conference="ICCV 2025"
   presentation_type="Poster"
+  description="* Equal contribution. We use lateral inhibition to help spiking transformers focus on relevant tokens."
 %}
 </section>
 
@@ -40,9 +52,4 @@ redirect_from:
 <section id="education" class="home-section">
   <h2>Education</h2>
   {% include education.html %}
-</section>
-
-<section id="experience" class="home-section">
-  <h2>Academic Experience</h2>
-  {% include academic.html %}
 </section>
