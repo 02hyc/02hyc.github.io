@@ -2,8 +2,8 @@
 permalink: /
 layout: home
 author_profile: false
-excerpt: "Yanchen Huang is a computer science Ph.D. student at Westlake University and Zhejiang University, currently interning at Baidu."
-intro: "I’m pursuing a Ph.D. in computer science at Westlake University and Zhejiang University and currently interning at Baidu. I study spiking transformers and write about how to evaluate research ideas proposed by language models."
+excerpt: "Yanchen Huang is a computer science Ph.D. student at Westlake University and Zhejiang University and a research intern at Baidu."
+intro: "I’m a research intern at Baidu and a Ph.D. student in computer science at Westlake University and Zhejiang University. I study spiking transformers and write about how to evaluate research ideas proposed by language models."
 redirect_from:
   - /about/
   - /about.html
@@ -16,13 +16,6 @@ redirect_from:
 
 <section id="publications" class="home-section">
   <h2>Publications</h2>
-
-{% include publications.html
-  title="Enhancing spiking transformers with temporal feedback coding and global-local dynamic neurons"
-  authors="Zeqi Zheng, Zizheng Zhu, Yingchao Yu, Changze Lv, <strong>Yanchen Huang</strong>, Junfeng Tang, Zhaofei Yu, Luziwei Leng, Yaochu Jin"
-  paper_url="https://doi.org/10.1016/j.neunet.2026.109338"
-  conference="Neural Networks, 2026"
-%}
 
 {% include publications.html
   image_path="/images/SpiLiFormer.png"
