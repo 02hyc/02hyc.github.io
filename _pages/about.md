@@ -2,8 +2,8 @@
 permalink: /
 layout: home
 author_profile: false
-excerpt: "Yanchen Huang is a computer science Ph.D. student at Westlake University and Zhejiang University and a research intern at Baidu."
-intro: "I’m a research intern at Baidu and a Ph.D. student in computer science at Westlake University and Zhejiang University. I study spiking transformers and write about how to evaluate research ideas proposed by language models."
+excerpt: "Yanchen Huang is a research intern at Baidu, a computer science Ph.D. student at Westlake University and Zhejiang University, and a student at Shanghai Innovation Institute. His research focuses on large language model evaluation."
+intro: "I’m a research intern at Baidu and a Ph.D. student in computer science at Westlake University and Zhejiang University. I’m also a student at Shanghai Innovation Institute. My research focuses on evaluating large language models."
 redirect_from:
   - /about/
   - /about.html
