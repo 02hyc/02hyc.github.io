@@ -217,7 +217,7 @@ strong {
   gap: 1.5rem;
 }
 
-.site-monogram,
+.site-avatar,
 .shell-link,
 .theme-toggle {
   display: grid;
@@ -234,14 +234,18 @@ strong {
   transition: border-color 160ms, color 160ms;
 }
 
-.site-monogram {
+.site-avatar {
   width: 30px;
   height: 30px;
-  font: 0.8125rem var(--display);
-  color: var(--ink);
+  overflow: hidden;
 }
 
-.site-monogram:hover {
+.site-avatar img {
+  width: 100%;
+  height: auto;
+}
+
+.site-avatar:hover {
   outline: 1px solid var(--gold);
   outline-offset: 3px;
   text-decoration: none;

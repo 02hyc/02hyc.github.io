@@ -1,6 +1,8 @@
 <header class="site-header">
   <div class="site-header__inner">
-    <a class="site-monogram" href="{{ '/#main' | relative_url }}" aria-label="Yanchen Huang — back to top">YH</a>
+    <a class="site-avatar" href="{{ '/#main' | relative_url }}" aria-label="Yanchen Huang — back to top">
+      <img src="{{ '/images/nav-avatar.jpg' | relative_url }}" alt="" width="30" height="30">
+    </a>
     <nav class="site-nav" aria-label="Page sections">
       {% for link in site.data.navigation.main %}
         <a href="{{ link.url | relative_url }}">{{ link.title }}</a>
