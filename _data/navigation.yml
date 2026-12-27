@@ -1,11 +1,13 @@
 main:
-  - title: "Experience"
-    url: /#experience
+  - title: "About"
+    url: /#bio
+  - title: "Journey"
+    url: /#journey
+  - title: "News"
+    url: /#news
   - title: "Publications"
     url: /#publications
-  - title: "Writing"
+  - title: "Blogs"
     url: /#writing
   - title: "Education"
     url: /#education
-  - title: "Blog"
-    url: /Blog/

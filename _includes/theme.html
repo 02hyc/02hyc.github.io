@@ -1,0 +1,9 @@
+<script>
+  try {
+    const theme = localStorage.getItem(document.documentElement.dataset.themeKey || 'theme');
+    if (theme === 'light' || theme === 'dark') document.documentElement.dataset.theme = theme;
+  } catch (error) {
+    /* Fall back to the default palette if storage is unavailable. */
+  }
+</script>
+<script src="{{ '/assets/js/site.js' | relative_url }}" defer></script>

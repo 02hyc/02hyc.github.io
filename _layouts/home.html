@@ -5,10 +5,12 @@ layout: default
 {% include base_path %}
 
 <main id="main" class="site-container home" role="main">
-  <section class="profile-intro" aria-labelledby="profile-name">
+  <section id="bio" class="profile-intro" aria-labelledby="profile-name">
     <div class="profile-intro__copy">
       <h1 id="profile-name">Yanchen Huang <span lang="zh-CN">黄琰琛</span></h1>
-      <p class="profile-summary">{{ page.intro | escape }}</p>
+      {% include bio.html %}
+      <p class="profile-summary">You can reach me at <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>.</p>
+      <p class="profile-summary">For a command-line version of this page, open the <a href="{{ '/shell.html' | relative_url }}">terminal</a>. Try <code>help</code>, <code>tree</code> or <code>papers</code>.</p>
       {% include profile-links.html %}
     </div>
     <figure class="profile-photo">

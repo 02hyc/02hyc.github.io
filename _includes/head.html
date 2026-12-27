@@ -13,7 +13,7 @@
 <meta name="theme-color" content="#ffffff">
 <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | strip_newlines | escape }}">
 
-<!-- For all browsers -->
+{% include theme.html %}
 {% assign stylesheet_version = site.github.build_revision %}
 {% unless stylesheet_version %}
   {% assign stylesheet_version = site.time | date: '%s' %}

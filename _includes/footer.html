@@ -1,5 +1,5 @@
 <div class="site-footer__inner">
-  <p>&copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}</p>
+  <p>&copy; {{ site.time | date: '%Y' }} {{ site.name | default: site.title }}{% if page.url == "/" %} · <span class="credit">Template stolen from <a href="https://alrightlone.github.io/">Junhan Zhu</a>.</span>{% endif %}</p>
   <p class="site-footer__links">
     <a href="mailto:{{ site.author.email }}">Email</a>
     <span aria-hidden="true">/</span>

@@ -1,10 +1,14 @@
 <header class="site-header">
   <div class="site-header__inner">
-    <a class="site-title" href="{{ '/' | relative_url }}">{{ site.name | default: site.title }}</a>
-    <nav class="site-nav" aria-label="Primary navigation">
+    <a class="site-monogram" href="{{ '/#main' | relative_url }}" aria-label="Yanchen Huang — back to top">YH</a>
+    <nav class="site-nav" aria-label="Page sections">
       {% for link in site.data.navigation.main %}
-        <a href="{% if link.url contains 'http' %}{{ link.url }}{% else %}{{ link.url | relative_url }}{% endif %}">{{ link.title }}</a>
+        <a href="{{ link.url | relative_url }}">{{ link.title }}</a>
       {% endfor %}
     </nav>
+    <a class="shell-link" href="{{ '/shell.html' | relative_url }}" aria-label="Open the terminal view" title="Open the terminal view">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4" width="19" height="16" rx="2.5"/><path d="m7 10 2.6 2.2L7 14.4m5.4 0h4.2"/></svg>
+    </a>
+    {% include theme-toggle.html %}
   </div>
 </header>
